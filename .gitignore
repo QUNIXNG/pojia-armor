@@ -1,0 +1,3 @@
+# 运行时生成的开关状态，每个安装目录一份，不进仓库
+state.json
+state.json.tmp
